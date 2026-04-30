@@ -87,6 +87,4 @@ As soon as you submit, our automated "Judge" will train your model, evaluate it,
 - PRN - 1132231196
   
 
----
 
-*"Creating more than Consuming" — Let's build a better protein classifier together!*
