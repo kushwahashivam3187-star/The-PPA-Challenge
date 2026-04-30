@@ -83,9 +83,9 @@ As soon as you submit, our automated "Judge" will train your model, evaluate it,
 
 ## Team Members
 
-- Sahil : Roll Number XXXXXXXX
-- Member 2 : Roll Number XXXXXXXX
-- Member 3 : Roll Number XXXXXXXX
+- Shivam Kushwaha
+- PRN - 1132231196
+  
 
 ---
 
